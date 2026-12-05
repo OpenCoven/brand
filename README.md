@@ -1,5 +1,7 @@
 # OpenCoven Brand
 
+<img src="https://raw.githubusercontent.com/OpenCoven/.github/93d44fab673718401cf8374d1a579813c163db1b/profile/assets/readme-kit/craft.svg" width="100%" alt="" />
+
 The official source of truth for OpenCoven's visual identity, voice, and brand system.
 
 > If it carries the Coven's name, it should look, sound, and feel like it belongs here.
