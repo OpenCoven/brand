@@ -21,7 +21,7 @@ Validate the export with Node 20+:
 npm run check
 ```
 
-The package/profile version is `1.0.0`. Consumers must pin an immutable commit or release and run a byte/semantic canary before updating.
+The package/profile version is `1.1.0`. Consumers must pin an immutable commit or release and run a byte/semantic canary before updating.
 
 ## Repository map
 
@@ -38,7 +38,7 @@ The package/profile version is `1.0.0`. Consumers must pin an immutable commit o
 ## Current identity rules
 
 - Canonical mark: flat, symmetric crown/lotus, monochrome, legible at favicon size.
-- Brand anchor: Coven Violet `#8E3DFF`; accessible action variants are exported per theme.
+- Brand anchor: Coven Lavender, `#6859AC` on light surfaces and `#9386D0` on dark. It is the only accent. The electric violet `#8E3DFF` family is retired.
 - No retired hood/crescent/trident geometry, gradients, glow, smoke, sparkles, or fake depth on the mark.
 - Typography: display, reading, and mono roles exported by the profile; no commercial font may be bundled without a license.
 - Voice: clear, technically grounded, emotionally resonant, never fake-mystical. Familiar language clarifies architecture rather than obscuring it.

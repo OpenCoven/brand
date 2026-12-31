@@ -1,4 +1,4 @@
-# OpenCoven web surface profile v1.0.0
+# OpenCoven web surface profile v1.1.0
 
 **Status:** stable for public web consumers  
 **Owner:** `OpenCoven/brand`  
@@ -36,7 +36,7 @@ Do not use the retired hood, crescent, trident, torch, or COMUX-era sigils as cu
 4. `--oc-surface-3`: selected, nested, or high-density technical surface.
 5. `--oc-border` / `--oc-border-strong`: structural separation, not decoration.
 
-Violet is the identity/action anchor, not a universal status color. Presence, action, success, pending/reconciling, blocked/rejected, and neutral evidence each have distinct semantic tokens and must also carry text, icon, shape, or weight.
+Coven Lavender is the identity/action anchor, not a universal status color. Presence, action, success, pending/reconciling, blocked/rejected, and neutral evidence each have distinct semantic tokens and must also carry text, icon, shape, or weight.
 
 ## Theme contract
 
@@ -63,11 +63,11 @@ All text/control contrast pairs listed in `web/profile.json` are validated at 4.
 
 The exported scale is 4/8/12/16/24/32/48/64/96 px. Use 48–96 px vertical bands for narrative sections, 16–24 px inside evidence panels, and 8–16 px between related actions.
 
-Radii are exactly 4/8/12/16 px. Choose one radius by hierarchy; do not invent route-local scales. Shadows are quiet separation. Avoid luminous violet glow around ordinary controls or cards.
+Radii are exactly 4/8/12/16 px. Choose one radius by hierarchy; do not invent route-local scales. Shadows are quiet separation. Avoid luminous lavender glow around ordinary controls or cards.
 
 ## Action hierarchy
 
-A decision surface may have one filled action. Secondary and quiet actions remain outlined or text-like. Violet indicates an action or identity anchor only where the accompanying semantics are clear.
+A decision surface may have one filled action. Secondary and quiet actions remain outlined or text-like. Lavender indicates an action or identity anchor only where the accompanying semantics are clear.
 
 ## Status and maturity
 
@@ -75,7 +75,7 @@ A decision surface may have one filled action. Secondary and quiet actions remai
 - **Beta / reconciling / stale:** amber semantic treatment plus explicit wording.
 - **Blocked / rejected / unavailable:** red semantic treatment plus explicit wording.
 - **Experimental / protocol direction / planned / archived:** neutral evidence treatment plus the exact maturity term.
-- **Presence:** violet treatment plus “connected,” “active embodiment,” or equivalent text.
+- **Presence:** lavender treatment plus “connected,” “active embodiment,” or equivalent text.
 
 Never use a colored dot alone. Never display unavailable proof as zero-valued negative social proof.
 
