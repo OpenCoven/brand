@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "schemaVersion": "opencoven.brand-web-profile/v1",
-  "profileVersion": "1.0.0",
+  "profileVersion": "1.1.0",
   "status": "stable",
   "releasedAt": "2026-08-30",
   "canonicalAsset": {
@@ -20,8 +20,8 @@
       "oc-bg": "#FCFAFE", "oc-surface-1": "#FFFFFF", "oc-surface-2": "#F6F0FA", "oc-surface-3": "#ECE3F2",
       "oc-text": "#1A1320", "oc-text-muted": "#5D5265", "oc-text-subtle": "#74667E",
       "oc-border": "#D8CCE0", "oc-border-strong": "#B9A8C4",
-      "oc-action": "#7A22EE", "oc-action-hover": "#6410CC", "oc-on-action": "#FFFFFF", "oc-focus": "#6E19DA",
-      "oc-presence": "#5E2A8A", "oc-on-presence": "#FFFFFF",
+      "oc-action": "#6859AC", "oc-action-hover": "#5C4E97", "oc-on-action": "#FFFFFF", "oc-focus": "#6859AC",
+      "oc-presence": "#6859AC", "oc-on-presence": "#FFFFFF",
       "oc-success-bg": "#E7F6EC", "oc-success-text": "#17683A",
       "oc-pending-bg": "#FFF4D3", "oc-pending-text": "#704B00",
       "oc-blocked-bg": "#FDEBEC", "oc-blocked-text": "#8A1C1C",
@@ -31,8 +31,8 @@
       "oc-bg": "#050409", "oc-surface-1": "#0F0D14", "oc-surface-2": "#17131E", "oc-surface-3": "#211A2B",
       "oc-text": "#F7F3FA", "oc-text-muted": "#CBBFD3", "oc-text-subtle": "#A998B5",
       "oc-border": "#3B3146", "oc-border-strong": "#5B4B69",
-      "oc-action": "#8E3DFF", "oc-action-hover": "#7A22EE", "oc-on-action": "#FFFFFF", "oc-focus": "#C9A7FF",
-      "oc-presence": "#B991FF", "oc-on-presence": "#050409",
+      "oc-action": "#9386D0", "oc-action-hover": "#A095D6", "oc-on-action": "#050409", "oc-focus": "#9386D0",
+      "oc-presence": "#9386D0", "oc-on-presence": "#050409",
       "oc-success-bg": "#11281B", "oc-success-text": "#93E6B4",
       "oc-pending-bg": "#2B210D", "oc-pending-text": "#FFD27A",
       "oc-blocked-bg": "#321517", "oc-blocked-text": "#FFB4AC",
@@ -79,7 +79,7 @@
     "reducedMotion": "Remove translation, scale, parallax, autoplay, and decorative looping while preserving state changes immediately."
   },
   "statusSemantics": {
-    "presence": "A live/connected embodiment; violet plus a text label or shape.",
+    "presence": "A live/connected embodiment; Coven Lavender plus a text label or shape.",
     "action": "A user-invoked operation; never reuse presence color as the only cue.",
     "verified": "Evidence-backed success; green treatment plus check/text.",
     "pending": "Waiting, reconciling, or stale; amber treatment plus clock/text.",

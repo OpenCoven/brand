@@ -80,16 +80,16 @@ Do not substitute gradient, mark-only, black-only, monoline, or external avatar 
 --oc-black: #080808;
 --oc-white: #ffffff;
 
-/* Violet Spectrum (Signature) */
---oc-purple-1: #6a5fa0;      /* Dim / secondary */
---oc-purple-2: #9A8ECD;      /* Primary UI accent — canonical violet */
+/* Coven Lavender (Signature) — values match web/profile.* */
+--oc-purple-1: #6859AC;      /* Light-surface accent; white text on it */
+--oc-purple-2: #9386D0;      /* Dark-surface accent — canonical lavender */
 --oc-purple-3: #b8afdc;      /* Light / subtle */
---oc-purple-glow: #9A8ECD;   /* Hover states — same as primary, no glow shadow */
+--oc-purple-glow: #9386D0;   /* Hover states — same as primary, no glow shadow */
 ```
 
 ### Usage Guidelines
 - **90% black / white** — compose UI on neutral foundation
-- **10% violet accents** — hover states, active borders, labels, identity moments
+- **10% lavender accents** — hover states, active borders, labels, identity moments
 - **No gradients. Ever.** — flat solid colors only; this rule has no exceptions
 - **No glow shadows** — border-color changes on hover, not box-shadow glow
 - **No blur/glass** — no backdrop-filter; panels are solid surface colors
@@ -103,7 +103,7 @@ Do not substitute gradient, mark-only, black-only, monoline, or external avatar 
 --oc-surface-3: #1a1a1a;    /* Hover surface */
 --oc-border-subtle: rgba(255,255,255,0.06);
 --oc-border-strong: rgba(255,255,255,0.10);
---oc-border-violet: rgba(154,142,205,0.18);  /* Accent borders */
+--oc-border-violet: rgba(147,134,208,0.18);  /* Accent borders */
 ```
 
 ---
@@ -175,7 +175,7 @@ OpenCoven UI uses a **field manual aesthetic**: high information density, monosp
 - **Ruled borders** — thin `rgba(255,255,255,0.06–0.10)` lines as structural dividers
 - **Dense but readable** — generous line-height in body copy, tight in labels
 - **Hover = border change** — `border-color` shifts on hover; never `box-shadow` glow, never `transform: scale`
-- **Violet for identity** — `#9A8ECD` on labels, active states, accent borders only; not backgrounds
+- **Lavender for identity** — `#9386D0` on labels, active states, accent borders only; not backgrounds
 
 ### Typography in UI
 ```
@@ -188,7 +188,7 @@ Code / terminal:      JetBrains Mono, 400
 ### Button Style
 - Sharp corners (border-radius: 4–5px)
 - Monospace label, uppercase, 10–11px
-- Primary: solid `#9A8ECD` fill, `#080808` text
+- Primary: solid `#9386D0` fill, `#080808` text
 - Secondary: transparent, subtle border
 - **No pill shapes** on primary actions
 - **No box-shadow on hover** — only border-color and background shift
@@ -202,9 +202,9 @@ Code / terminal:      JetBrains Mono, 400
 ### Hero Section
 - **Background:** `#080808` — pure flat black
 - **No ambient wash divs, no radial halos, no grid overlays**
-- **Headline:** Inter 800, flat `#9A8ECD` span (no gradient clip)
-- **Kicker:** JetBrains Mono, 10px, 0.18em tracking, prefixed with a 20px violet rule
-- **CTAs:** Sharp corners, monospace labels; primary is solid violet fill
+- **Headline:** Inter 800, flat `#9386D0` span (no gradient clip)
+- **Kicker:** JetBrains Mono, 10px, 0.18em tracking, prefixed with a 20px lavender rule
+- **CTAs:** Sharp corners, monospace labels; primary is solid lavender fill
 - **Workspace card:** solid `#0f0f0f` surface, no backdrop-filter, no inner glow
 - **Hero footer:** JetBrains Mono, 9px, ruled top border, muted
 
@@ -221,7 +221,7 @@ and a place to coordinate without becoming opaque.
 ```
 
 **CTAs:**
-- **Primary:** "Join the Discord" (solid violet `#9A8ECD`)
+- **Primary:** "Join the Discord" (solid lavender `#9386D0`)
 - **Secondary:** "View on GitHub", "Read the field notes" (transparent, subtle border)
 
 #### Sections
@@ -253,7 +253,7 @@ and a place to coordinate without becoming opaque.
 
 ### UI Style
 - **No glass, no blur** — solid surfaces only
-- **Borders:** `rgba(255,255,255,0.06–0.10)` structural, `rgba(154,142,205,0.18)` violet accent
+- **Borders:** `rgba(255,255,255,0.06–0.10)` structural, `rgba(147,134,208,0.18)` lavender accent
 - **Hover states:** border-color shift only — no glow, no scale, no shadow
 - **Spacing:** generous negative space between sections
 - **Shadows:** none
@@ -410,7 +410,7 @@ animation: breathe 2.5s ease-in-out infinite;
 - Keep compositions centered and balanced
 - Use negative space aggressively
 - Let the logo carry the identity
-- Maintain consistent violet accent usage (10% rule)
+- Maintain consistent lavender accent usage (10% rule)
 - Ensure all text is high contrast
 - Use monospace for all labels, badges, nav items, metadata
 - Sharp corners on interactive elements (4–5px radius)
@@ -546,12 +546,13 @@ letter-spacing: -0.02em;
 
 ## 13. Versioning & Maintenance
 
-**Current Version:** 1.1.0 (2026-05-24)
+**Current Version:** 1.2.0 (2026-12-31)
 
 **Last Reviewed:** 2026-05-24
 **Reviewed By:** Val + Nova
 
 **Change Log:**
+- **v1.2.0** – Coven Lavender is the only accent: `#9386D0` on dark, `#6859AC` on light, matching `web/profile.*` 1.1.0. Retired the separate `#9A8ECD` value and every electric violet.
 - **v1.1.0** – Field manual redesign: no-gradient rule (hard), flat violet `#9A8ECD`, JetBrains Mono for labels, solid surfaces, sharp corners, hover = border-color only. Removed all gradient/glow/glass patterns.
 - **v1.0.0** – Initial production-ready system
 

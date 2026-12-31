@@ -28,7 +28,7 @@ Every state requires visible wording or another non-color cue.
 
 ## Landing-specific removals
 
-- Eliminate route-local violet scales and historical gradients/glow.
+- Eliminate route-local violet or lavender scales and historical gradients/glow.
 - Replace multiple radius systems with 4/8/12/16 px.
 - Replace private font stacks with exported roles.
 - Keep 3D/WebGL outside the render-critical path and preserve a complete static ward.
